@@ -1,0 +1,12 @@
+name = "apisunhot-taixiu-zeuss"
+main = "worker.js"
+compatibility_date = "2026-04-01"
+
+[[kv_namespaces]]
+binding = "ZEUSS_KV"
+id = "cfcc1efb1d0842f7b11dc515242f94fd"
+preview_id = "cfcc1efb1d0842f7b11dc515242f94fd"
+
+[vars]
+SUNHOT_HISTORY_URL = "https://julian-obtain-deleted-chair.trycloudflare.com/sunhot/api/tx/history"
+MAX_HISTORY_ITEMS = "5000"
